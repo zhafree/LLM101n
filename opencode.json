@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "anthropic/claude-sonnet-4-5",
+  "instructions": "This is LLM101n, an educational course repository for building a Storyteller AI Large Language Model from scratch. Code is written in Python, C, and CUDA. Prioritize clarity and educational value over performance. Each chapter is self-contained. Avoid adding unnecessary dependencies."
+}
